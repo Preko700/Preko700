@@ -1,28 +1,56 @@
-# Adrián Monge Mairena
+![Adrián Monge Mairena — an oscilloscope trace](assets/scope.svg)
 
-Computer Engineering student at the **Instituto Tecnológico de Costa Rica (TEC)** building at the intersection of embedded systems and application software.
+# `AMM-700` · Computer Engineer, in development
 
-- Embedded systems: MicroPython, Raspberry Pi Pico W, sensors, real-time device logic
-- Software: Python, C#, TypeScript, Java, SQL
-- Web and data: Next.js, React, REST APIs, SQLite, SQL Server
-- Leadership: Vice President, ASEIC (2026-2027)
-- Languages: Spanish (native), English (C1)
+**Datasheet, rev. 2026-12.** A Computer Engineering student at the Costa Rica Institute of Technology (TEC) who is equally comfortable with a breadboard and a pull request.
 
 [LinkedIn](https://www.linkedin.com/in/preko700/) · [Email](mailto:adrimonge2014@gmail.com)
 
-## Selected projects
+## Features
 
-| Project | Engineering evidence | Stack |
+- Embedded and electronics: Arduino, Raspberry Pi Pico W, MicroPython, op-amps, LTspice
+- Systems and software: C++, C, C#, Python, Java, TypeScript, Swift, SQL
+- Web and data: React, Next.js, Node.js, .NET, PostgreSQL, SQLite, MongoDB, Redis
+- Toolbox: Linux (WSL), Git, Bash, CMake, Docker, GitHub Actions
+
+## Typical applications
+
+| Build | What it does | Made with |
 | --- | --- | --- |
-| [Edge Telemetry Lab](https://github.com/Preko700/edge-telemetry-lab) | Resilient async telemetry pipeline with backpressure, retry logic, anomaly detection, SQLite persistence, automated tests, and CI | Python, asyncio, SQLite, GitHub Actions |
-| [Pinball](https://github.com/Preko700/Pinball) | Physical pinball machine integrating custom circuitry, sensors, display animations, and audio | MicroPython, Raspberry Pi Pico W |
-| [GreenView](https://github.com/Preko700/GreenView) | IoT dashboard for sensor monitoring, device control, alerts, and data visualization | TypeScript, Next.js, Tailwind CSS, SQLite |
-| [Traffic Simulator](https://github.com/Preko700/Traffic-Simulator) | Graph-based routing with Dijkstra, blocked-road handling, vehicle simulation, and separated Core/UI layers | C#, .NET, WPF |
-| [Bomberman](https://github.com/Preko700/Bomberman) | Playable game using object-oriented design, event handling, and collision logic | Python |
-| [Super Smash Trees](https://github.com/JimenaCastillo/SUPER-SMASH-TREES) | Collaborative Unity game project | C#, Unity |
+| [Pinball](https://github.com/Preko700/Pinball) | A real, physical pinball machine: custom circuits, sensors, animations and sound | MicroPython · Pico W |
+| [Edge Telemetry Lab](https://github.com/Preko700/edge-telemetry-lab) | Sensor pipeline with backpressure, retries, anomaly detection and tests | Python · asyncio · SQLite |
+| [Dijkstra vs A*](https://github.com/Preko700/dijkstra-vs-astar) | Same engine, two searches, measured over random grids and mazes | C++17 · CTest |
+| [Complexity Benchmark](https://github.com/Preko700/analisis-complejidad-benchmark) | Does the Big-O on paper show up on the clock? | Python |
+| [GreenView](https://github.com/Preko700/GreenView) | IoT sensor dashboard with per-device alerts (contributor) | TypeScript · Next.js |
+| [Traffic Simulator](https://github.com/Preko700/Traffic-Simulator) | Routes and vehicles on a graph, core separated from the UI (team) | C# |
+| [Bomberman](https://github.com/Preko700/Bomberman) | The classic, rebuilt to learn object-oriented design | Python |
 
-## Current focus
+Also on the bench: **an optical link** that sends 4 bits as light pulses and turns them into sound, and **TecFlix**, a video-streaming system built as a team in C++ and React.
 
-- Building reliable software for connected and embedded devices
-- Strengthening Linux, automated testing, CI/CD, and C/C++ skills
-- Seeking a software or embedded engineering internship in Costa Rica
+## Electrical characteristics
+
+| Parameter | Value |
+| --- | --- |
+| Spanish | native |
+| English | C2 · EF SET 87/100 |
+| Certification | AI Engineer for Developers Associate · DataCamp |
+| Side channel | Vice President of ASEIC, TEC's Computer Engineering student association (2026–2027) |
+| Expected graduation | February 2028 |
+
+## Absolute maximum ratings
+
+> Do not expose this device to untested code, unnamed magic numbers or `git push --force` on `main` for prolonged periods.
+
+## Current status
+
+```text
+[ OK ] studying .............. TEC, Computer Engineering
+[ OK ] building .............. embedded + software projects
+[ .. ] looking for ........... software or embedded internship (CR / remote)
+```
+
+## Signal trace
+
+![A snake eating the contribution graph](https://raw.githubusercontent.com/Preko700/Preko700/output/snake.svg)
+
+*Pura vida.*
